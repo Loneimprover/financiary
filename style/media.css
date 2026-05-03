@@ -1,0 +1,305 @@
+
+@media (max-width:1100px) {
+    .client_cards {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+}
+
+@media (max-width:1000px) {
+    .invests {
+        gap: 25px;
+    }
+}
+
+@media (max-width:900px) {
+    .info_map {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+@media (max-width:800px) {
+    
+    .sect_h2,
+    .head_title {
+        font-size: 30px;
+    }
+
+    .sect_p {
+        font-size: 14px;
+    }
+
+    .contact_b_info .sect_topic .sect_h2,
+    .nav_title,
+    .card_h3 {
+        font-size: 19px;
+        width: auto;
+    }
+
+    .contact_b_info .sect_topic .sect_p {
+        font-size: 14px;
+        width: auto;
+    }
+
+    .head_network {
+        align-items: center;
+    }
+    .head_info{
+        align-items: center;
+    }
+    .doc_h,
+    .nav_link,
+    .head_info {
+        font-size: 14px;
+    }
+
+    .each_bar,
+    .nav_member,
+    .option {
+        font-size: 14px;
+    }
+
+    .nav_member {
+        padding: 10px;
+    }
+
+    .users-icon {
+        font-size: 30px;
+    }
+
+    .feature_p {
+        font-size: 14px;
+        padding: 0;
+    }
+
+    .invest_card {
+        padding: 20px;
+    }
+
+    .sect_invests .invest_card {
+        padding: 20px;
+    }
+
+    .contact_doc {
+        gap: 5px;
+    }
+
+    .final_p {
+        font-size: 14px;
+    }
+
+    .bottom_contacts {
+        padding: 10px 15px;
+    }
+
+    header {
+        height: 550px;
+    }
+
+    .option {
+        padding: 10px;
+    }
+
+    .sect_topic {
+        margin-bottom: 40px;
+    }
+
+    section {
+        margin-top: 70px;
+    }
+
+    .sect_invests {
+        grid-template: 1fr 1fr 1fr / 1fr 1fr;
+        grid-auto-rows: minmax(6, 10);
+    }
+
+    .booking_register {
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .input_h_in input {
+        padding: 5px 10px;
+    }
+
+    .right_icon {
+        top: 10px;
+        left: 10px;
+        font-size: 20px;
+    }
+
+    .premium_card {
+        width: auto;
+        padding: 20px 15px;
+        gap: 20px;
+    }
+
+    .contact_b_info {
+        align-items: center;
+    }
+
+    .right {
+        font-size: 8px;
+    }
+
+    .buy_button {
+        padding: 10px 0;
+    }
+}
+
+@media (max-width:700px) {
+    nav {
+        overflow: hidden;
+        width: 250px;
+        height: 100vh;
+        background: darkslategray;
+        left: 0;
+        top: 0;
+        padding: 20px;
+        transform: translateX(-100%);
+    }
+
+    .nav {
+        height: 100%;
+        flex-direction: column;
+        justify-content: space-between;
+        
+    }
+
+    .nav * {
+        flex-direction: column;
+    }
+    .nav_logins{
+        gap: 15px;
+    }
+    .nav_member{
+        flex-direction: row;
+    }
+
+    .circle-icon{
+        transform: translateX(0);
+    }
+    .idk .sect_invests .invest_card{
+        padding:  10px 10px 10px 25px;
+    }
+    .footer_contact{
+        flex-direction: column;
+        padding: 40px 50px;
+    }
+    .head_network{
+        margin: 0;
+    }
+}
+@media (max-width:650px) {
+
+    .sect_invests {
+        grid-template: 150px / 320px;
+        grid-auto-rows: minmax(1, 10);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .premium_cards{
+        flex-direction: column;
+        align-items: center;
+        .premium_card{
+            width: 300px;
+        }
+    }
+    .invests{
+        flex-direction: column;
+    }
+    .booking{
+        flex-direction: column;
+        gap: 0;
+    }
+    .booking_image{
+        width: 100%;
+        height: auto;
+    }
+    #product{
+        margin-top: 500px;
+    }
+    .booking_register{
+        width: 100%;
+    }
+    .client_card_info{
+        padding: 20px;
+    }
+    .head_info{
+        text-align: center;
+    }
+    .doc_h{
+        margin-top: 20px;
+        font-size: 16px;
+    }
+    .client_card{
+        flex-direction: column;
+    }
+    .final_icons{
+        padding: 0;
+    }
+    .sect_p{
+        width: auto;
+        text-align: center;
+    }
+    .sect_h2{
+        font-size: 28px;
+        text-align: center;
+        height:auto;
+        width: auto;
+    }
+    .contact_b_info{
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+}
+
+@media (max-width:500px) {
+    .info_map img{
+        width: 300px;
+        height: 200px;
+    }
+    .head_network{
+        padding: 100px 15px 15px;
+    }
+
+}
+@media (max-width: 400px) {
+    .head_network .head_title{
+        text-align: center;
+        font-size: 28px;
+    }
+    .bottom_contacts{
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+    }
+    .client_card{
+        width: 290px;
+    }
+    .client_card_info{
+        padding: 10px;
+    }
+    .client_img{
+        width: 290px;
+    }
+    .footer_contact{
+        padding: 20px 40px;
+    }
+    .final_p{
+        text-align: center;
+    }
+    #product{
+        margin-top: 500px;
+    }
+    .invests{
+        margin-top: 40px;
+    }
+}
